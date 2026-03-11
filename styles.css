@@ -1,0 +1,58 @@
+:root {
+    --font: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#Title {
+    font-family: var(--font);
+}
+
+#Content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    font-family: var(--font);
+}
+
+.Row {
+    display: flex;
+    width: 100%;
+    height: 20%;
+    justify-content: space-evenly;
+    padding-bottom: 5px;
+    font-family: var(--font);
+}
+
+.Battle {
+    display: flex;
+    width: 20%;
+    justify-content: space-evenly;
+    align-items: center;
+    font-family: var(--font);
+    font-size: 0.8vw;
+}
+
+.Team {
+    aspect-ratio: 1/1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    width: 40%;
+    border: 3px solid black;
+    font-family: var(--font);
+    font-size: 1.5vw;
+    transition: 0.2s;
+}
+
+.Team[WIN] {
+    background-color: rgb(122, 179, 122);
+    border: 6px solid rgb(45, 124, 45);
+}
+
+.Team[LOSE] {
+    background-color: rgb(188, 73, 73);
+    border: 4px solid rgb(123, 29, 29);
+}
